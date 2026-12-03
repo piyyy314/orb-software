@@ -22,7 +22,7 @@ futures.workspace = true
 iroh = { version = "0.91.0", features = ["discovery-local-network"] }
 iroh-blobs = "0.93.0"
 iroh-gossip = "0.91.0"
-rand = "0.8"
+rand = "0.9"
 reqwest = { workspace = true, features = ["json"] }
 serde.workspace = true
 serde_json.workspace = true
